@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ellis AI Integration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7fb;
+            color: #333;
+        }
+        header {
+            background-color: #1a73e8;
+            color: white;
+            padding: 20px;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+        .hero {
+            padding: 60px;
+            background: white;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+        }
+        .section {
+            padding: 40px;
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        .contact-form input, .contact-form textarea, .contact-form select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+        .contact-form button {
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        footer {
+            background: #222;
+            padding: 20px;
+            color: white;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .dropdown {
+            background-color: #e9eff9;
+            padding: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ellis AI Integration</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">AI Services</a>
+        <a href="#booking">Book Consultation</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>AI Solutions for Small Businesses & Nonprofits</h2>
+    <p>Helping organizations integrate AI efficiently, safely, and effectively.</p>
+    <a href="#booking"><button style="padding:15px 25px;font-size:16px;">Book Your Consultation</button></a>
+</div>
+
+<div id="about" class="section">
+    <h2>About Us</h2>
+    <p>Ellis AI Integration specializes in bringing the power of artificial intelligence 
+    into small businesses and nonprofit organizations. We provide practical, deployable 
+    AI solutions that streamline workflows, reduce workload, and improve operations.</p>
+</div>
+
+<div id="services" class="section">
+    <h2>AI Services</h2>
+    
+    <div class="dropdown">
+        <h3>AI for Small Businesses</h3>
+        <p>Automation, customer service AI, workflow optimization, and more.</p>
+    </div>
+
+    <br>
+
+    <div class="dropdown">
+        <h3>AI for Nonprofits</h3>
+        <p>Grant writing assistance, outreach automation, scheduling, and data tools.</p>
+    </div>
+
+    <br>
+
+    <div class="dropdown">
+        <h3>AI Training & Consulting</h3>
+        <p>One-on-one training, staff onboarding, and custom AI strategy planning.</p>
+    </div>
+</div>
+
+<div id="booking" class="section">
+    <h2>Book a Consultation</h2>
+    <form class="contact-form" action="mailto:ellisaiintegration@gmail.com" method="POST" enctype="text/plain">
+        <label>Name:</label>
+        <input type="text" name="Name" required>
+
+        <label>Email:</label>
+        <input type="email" name="Email" required>
+
+        <label>Type of Service:</label>
+        <select name="Service">
+            <option value="Small Business AI Integration">Small Business AI Integration</option>
+            <option value="Nonprofit AI Solutions">Nonprofit AI Solutions</option>
+            <option value="AI Training & Support">AI Training & Support</option>
+        </select>
+
+        <label>Preferred Date & Time:</label>
+        <input type="text" name="Preferred Date">
+
+        <label>Description:</label>
+        <textarea name="Message" rows="5"></textarea>
+
+        <button type="submit">Submit Consultation Request</button>
+    </form>
+</div>
+
+<div id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email us anytime at: <strong>ellisaiintegration@gmail.com</strong></p>
+
+    <form class="contact-form" action="mailto:ellisaiintegration@gmail.com" method="POST" enctype="text/plain">
+        <label>Your Name:</label>
+        <input type="text" name="Name">
+
+        <label>Your Email:</label>
+        <input type="email" name="Email">
+
+        <label>Your Message:</label>
+        <textarea name="Message" rows="5"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2025 Ellis AI Integration — Empowering businesses through AI</p>
+</footer>
+
+</body>
+</html>
